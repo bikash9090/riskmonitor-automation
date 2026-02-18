@@ -1,0 +1,21 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<testng-results ignored="0" total="1" passed="1" failed="0" skipped="0">
+  <reporter-output>
+  </reporter-output>
+  <suite started-at="2026-02-17T12:59:52 IST" name="Default suite" finished-at="2026-02-17T13:00:41 IST" duration-ms="49532">
+    <groups>
+    </groups>
+    <test started-at="2026-02-17T12:59:52 IST" name="Default test" finished-at="2026-02-17T13:00:41 IST" duration-ms="49532">
+      <class name="cozentus.tests.ActiveEventsPageTest">
+        <test-method is-config="true" signature="setUp()[pri:0, instance:cozentus.tests.ActiveEventsPageTest@44c03695]" started-at="2026-02-17T12:59:52 IST" name="setUp" finished-at="2026-02-17T13:00:22 IST" duration-ms="29677" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- setUp -->
+        <test-method signature="validateRiskCountsOfEachEventsOnActiveEventsPage()[pri:0, instance:cozentus.tests.ActiveEventsPageTest@44c03695]" started-at="2026-02-17T13:00:22 IST" name="validateRiskCountsOfEachEventsOnActiveEventsPage" finished-at="2026-02-17T13:00:41 IST" duration-ms="19792" status="PASS">
+          <reporter-output>
+          </reporter-output>
+        </test-method> <!-- validateRiskCountsOfEachEventsOnActiveEventsPage -->
+      </class> <!-- cozentus.tests.ActiveEventsPageTest -->
+    </test> <!-- Default test -->
+  </suite> <!-- Default suite -->
+</testng-results>
